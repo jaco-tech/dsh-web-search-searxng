@@ -1,7 +1,7 @@
 {
   "name": "@jaco-tech/dsh-web-search-searxng",
   "description": "SearXNG-backed search provider for the DeepSeek Harness web capability seam (ctx.web). No auth, no API key.",
-  "version": "0.2.3",
+  "version": "0.3.0",
   "publishConfig": {
     "access": "public"
   },
@@ -31,18 +31,21 @@
     "web-search",
     "cordis-plugin"
   ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.2 <0.3.1-0"
+  },
   "peerDependencies": {
-    "@deepseek-ai/dsh-web": "0.2.2-rc.5",
-    "@deepseek-ai/cordis": "~4.1.0"
+    "@deepseek-ai/dsh-web": "0.3.0-rc.2",
+    "@deepseek-ai/cordis": "~4.2.0"
   },
   "dependencies": {
-    "@deepseek-ai/schemastery": "~3.18.5 || ~3.19.0"
+    "@deepseek-ai/schemastery": "~3.20.0"
   },
   "devDependencies": {
-    "@deepseek-ai/dsh": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-web": "0.2.2-rc.5",
-    "@deepseek-ai/dsh-settings": "0.2.2-rc.5",
-    "@deepseek-ai/cordis": "~4.1.0",
+    "@deepseek-ai/dsh": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-web": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-settings": "0.3.0-rc.2",
+    "@deepseek-ai/cordis": "~4.2.0",
     "typescript": "^5.7.0"
   },
   "scripts": {
