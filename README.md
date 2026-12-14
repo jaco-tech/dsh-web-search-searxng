@@ -25,10 +25,11 @@ with DSH 0.2.x.
 
 The manifest also declares `engines.dsh: ">=0.3.0-rc.2 <0.3.1-0"`. DSH's app-boot checks
 `engines.dsh` first and then ignores `peerDependencies` entirely, so this one range decides
-whether DSH 0.3.x loads the plugin: it admits every 0.3.0 prerelease and the 0.3.0 final
-(pre-releases only match a range naming a prerelease of the same `major.minor.patch`
-tuple, hence the `-0` upper bound) and refuses 0.3.1.x and later, which needs a new plugin
-release.
+whether DSH loads the plugin: it admits `0.3.0-rc.2` and the later 0.3.0 prereleases through
+the 0.3.0 final (`0.3.0-rc.1` and earlier are outside the range), and refuses 0.3.1.x and
+later, which needs a new plugin release. The `-0` upper bound is what excludes 0.3.1
+prereleases. That range is the DSH loader's compatibility decision only: npm still enforces
+the exact `@deepseek-ai/dsh-web` peer in `peerDependencies` independently when installing.
 
 ## Configure
 
